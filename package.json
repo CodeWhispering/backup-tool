@@ -1,0 +1,32 @@
+{
+  "name": "backup-tool",
+  "version": "1.0.0",
+  "description": "Arca: backup incremental de pastas para outro disco (só copia o que mudou; o resto vira hard link), versões navegáveis no Explorer, retenção por dia/semana/mês, conferência por SHA-256, restauração sem sobrescrever e agendamento. Linha de comando e painel local, sem dependências de produção.",
+  "type": "module",
+  "private": true,
+  "author": "NullVulp",
+  "license": "MIT",
+  "bin": {
+    "arca": "bin/arca.js"
+  },
+  "scripts": {
+    "dev": "node scripts/dev.js",
+    "build": "vite build",
+    "start": "node server/index.js",
+    "arca": "node bin/arca.js",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@fontsource/figtree": "^5.3.1",
+    "@fontsource/spline-sans-mono": "^5.3.1"
+  },
+  "devDependencies": {
+    "jsdom": "^31.0.1",
+    "vite": "^8.4.1",
+    "vitest": "^5.1.2"
+  }
+}

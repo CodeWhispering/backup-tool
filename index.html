@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Arca: backup incremental de pastas com versões, conferência e restauração." />
+    <meta name="theme-color" content="#1b2a3a" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <title>Arca — backups</title>
+  </head>
+  <body>
+    <header class="top">
+      <a class="brand" href="#/"><span class="brand__mark" aria-hidden="true"></span>Arca</a>
+      <p class="top__note">Backups com versões · roda só neste computador</p>
+    </header>
+    <main id="main" class="main"></main>
+    <dialog class="dialog" id="dialog"></dialog>
+    <dialog class="dialog dialog--picker" id="picker"></dialog>
+    <div class="toast" id="toast" role="status" hidden></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
