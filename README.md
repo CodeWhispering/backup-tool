@@ -2,7 +2,7 @@
 
 # Arca — backups com versões
 
-[![Testes](https://github.com/NullVulp/backup-tool/actions/workflows/testes.yml/badge.svg)](https://github.com/NullVulp/backup-tool/actions/workflows/testes.yml)
+[![Testes](https://github.com/CodeWhispering/backup-tool/actions/workflows/testes.yml/badge.svg)](https://github.com/CodeWhispering/backup-tool/actions/workflows/testes.yml)
 
 Copia pastas importantes (os documentos da empresa, as fotos da família) para outro disco e **guarda as versões anteriores**. Cada versão é uma pasta comum, com a data no nome, que dá para abrir no Explorer. Mesmo assim, o Arca só copia o que mudou: o resto vira *hard link* e não ocupa espaço de novo.
 

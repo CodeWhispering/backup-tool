@@ -4,7 +4,7 @@
   "description": "Arca: backup incremental de pastas para outro disco (só copia o que mudou; o resto vira hard link), versões navegáveis no Explorer, retenção por dia/semana/mês, conferência por SHA-256, restauração sem sobrescrever e agendamento. Linha de comando e painel local, sem dependências de produção.",
   "type": "module",
   "private": true,
-  "author": "NullVulp",
+  "author": "CodeWhispering",
   "license": "MIT",
   "bin": {
     "arca": "bin/arca.js"
